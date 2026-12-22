@@ -33,16 +33,6 @@ Knowledge bases in plain markdown. A base is a folder of notes that declares its
 - a local page that shows it as a map with a reader;
 - an MCP server, the way an AI agent such as Claude Code reaches a tool, that lets the agent read and write notes and refuses a write that breaks the rules before the file changes.
 
-kbdd runs on your machine. It calls no model and needs no account or API key. The server answers only on `127.0.0.1` unless you tell it otherwise.
-
-```bash
-npm i -g @kubabureau/kbdd             # the kbdd command
-kbdd init ~/notes --name my-notes     # an empty folder becomes a base
-kbdd serve                            # then open http://127.0.0.1:4321/
-```
-
-It needs Node 22.18 or newer.
-
 [Repository](https://github.com/kubabureau/kbdd) · [npm](https://www.npmjs.com/package/@kubabureau/kbdd) · MIT
 
 ## Sodan
@@ -54,8 +44,6 @@ A plugin for Claude Code that brings a way of working with an agent. It keeps a 
 /plugin install sodan@kubabureau
 /sodan:setup
 ```
-
-Setup is written for macOS and needs Claude Code 2.1.271 or later. It shows what it would change on the computer and changes it only at your "yes".
 
 [Repository](https://github.com/kubabureau/sodan) · MIT
 
