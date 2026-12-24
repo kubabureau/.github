@@ -8,7 +8,7 @@ The two tools give an AI agent a memory that a person can read, check and correc
 flowchart LR
     you(["You"])
     subgraph cc["Claude Code"]
-        sodan["Sodan<br/>rules, decision journal,<br/>review panel, interview"]
+        sodan["sodan<br/>rules, decision journal,<br/>review panel, interview"]
     end
     subgraph tool["kbdd"]
         mcp["MCP server<br/>refuses a write that breaks<br/>the rules of the base"]
@@ -35,7 +35,7 @@ Knowledge bases in plain markdown. A base is a folder of notes that declares its
 
 [Repository](https://github.com/kubabureau/kbdd) · [npm](https://www.npmjs.com/package/@kubabureau/kbdd) · MIT
 
-## Sodan
+## sodan
 
 A plugin for Claude Code that brings a way of working with an agent. It keeps a journal of the decisions you take in your own kbdd bases, reads them before it advises, convenes a panel of critics and a judge on a hard text or decision, and starts with a short interview so the agent knows who it works with. Nothing is written to a base without your "yes".
 
